@@ -38,7 +38,6 @@ import dev.bzassist.BzAssist;
  */
 public final class BazaarApi {
 	public static final String BAZAAR_URL = "https://api.hypixel.net/v2/skyblock/bazaar";
-	public static final String ITEMS_URL = "https://api.hypixel.net/v2/resources/skyblock/items";
 	private static final String USER_AGENT = "bzassist/" + BzAssist.MOD_VERSION + " (Fabric client mod)";
 
 	private static final HttpClient HTTP = HttpClient.newBuilder()
@@ -249,12 +248,22 @@ public final class BazaarApi {
 
 	/** GETs a URL, undoes gzip if the server used it, and returns the body as text. */
 	static String get(String url) throws IOException, InterruptedException {
-		HttpRequest request = HttpRequest.newBuilder(URI.create(url))
+		return get(url, "");
+	}
+
+	/** GETs a URL with an optional Hypixel {@code API-Key} header. */
+	static String get(String url, String apiKey) throws IOException, InterruptedException {
+		HttpRequest.Builder builder = HttpRequest.newBuilder(URI.create(url))
 				.header("User-Agent", USER_AGENT)
 				.header("Accept-Encoding", "gzip")
 				.timeout(Duration.ofSeconds(30))
-				.GET()
-				.build();
+				.GET();
+
+		if (apiKey != null && !apiKey.isBlank()) {
+			builder.header("API-Key", apiKey.trim());
+		}
+
+		HttpRequest request = builder.build();
 		HttpResponse<byte[]> response = HTTP.send(request, HttpResponse.BodyHandlers.ofByteArray());
 
 		if (response.statusCode() == 429 || response.statusCode() == 503) {

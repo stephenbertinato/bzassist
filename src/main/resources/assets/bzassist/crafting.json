@@ -1,0 +1,4000 @@
+{
+ "recipes": [
+  {
+   "id": "ABSOLUTE_ENDER_PEARL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_ENDER_PEARL",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "ACACIA_BIRDHOUSE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_ACACIA_LOG",
+     "qty": 384
+    }
+   ]
+  },
+  {
+   "id": "AMALGAMATED_CRIMSONITE_NEW",
+   "count": 2,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GLOWSTONE_DUST",
+     "qty": 32
+    },
+    {
+     "id": "ENCHANTED_MYCELIUM",
+     "qty": 8
+    },
+    {
+     "id": "ENCHANTED_MAGMA_CREAM",
+     "qty": 32
+    },
+    {
+     "id": "ENCHANTED_BLAZE_POWDER",
+     "qty": 32
+    },
+    {
+     "id": "ENCHANTED_RED_SAND",
+     "qty": 8
+    },
+    {
+     "id": "ENCHANTED_NETHER_STALK",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "AMALGAMATED_CRIMSONITE_NEW",
+   "count": 40,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GLOWSTONE",
+     "qty": 4
+    },
+    {
+     "id": "ENCHANTED_MYCELIUM_CUBE",
+     "qty": 1
+    },
+    {
+     "id": "WHIPPED_MAGMA_CREAM",
+     "qty": 4
+    },
+    {
+     "id": "ENCHANTED_BLAZE_ROD",
+     "qty": 4
+    },
+    {
+     "id": "ENCHANTED_RED_SAND_CUBE",
+     "qty": 1
+    },
+    {
+     "id": "MUTANT_NETHER_STALK",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "AUTO_SMELTER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COBBLESTONE",
+     "qty": 64
+    },
+    {
+     "id": "COAL",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "BACHELOR_ROSE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COMPACTED_WILD_ROSE",
+     "qty": 8
+    },
+    {
+     "id": "RED_ROSE",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "BAYOU_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BUSTED_BELT_BUCKLE",
+     "qty": 8
+    },
+    {
+     "id": "OLD_LEATHER_BOOT",
+     "qty": 1
+    },
+    {
+     "id": "ALLIGATOR_SKIN",
+     "qty": 8
+    },
+    {
+     "id": "BRONZE_BOWL",
+     "qty": 16
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    },
+    {
+     "id": "TORN_CLOTH",
+     "qty": 16
+    },
+    {
+     "id": "CONDENSED_WATER_LILY",
+     "qty": 1
+    },
+    {
+     "id": "RUSTY_COIN",
+     "qty": 64
+    },
+    {
+     "id": "POISON_SAMPLE",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "BEE_SALIVA",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HELIX_LOG",
+     "qty": 64
+    },
+    {
+     "id": "ENCHANTED_HONEYCOMB_BLOCK",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "BLAZE_WAX",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_BLAZE_POWDER",
+     "qty": 80
+    },
+    {
+     "id": "BEZOS",
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "BLOOD_SOAKED_COINS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HEMOGLASS",
+     "qty": 32
+    },
+    {
+     "id": "BLOOD_STAINED_COINS",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "BLOOD_STAINED_COINS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HEMOGLASS",
+     "qty": 4
+    },
+    {
+     "id": "FRESHLY_MINTED_COINS",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "BLOOMING_THORNS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CACTUS_FLOWER",
+     "qty": 18
+    },
+    {
+     "id": "THORN_FRAGMENT",
+     "qty": 4
+    },
+    {
+     "id": "THORNSHADE",
+     "qty": 2
+    },
+    {
+     "id": "COMPACTED_WILD_ROSE",
+     "qty": 18
+    }
+   ]
+  },
+  {
+   "id": "BLUE_ICE_HUNK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ICE_HUNK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "BOX_OF_SEEDS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SEEDS",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "BRAIDED_GRIFFIN_FEATHER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "GRIFFIN_FEATHER",
+     "qty": 160
+    },
+    {
+     "id": "SOUL_STRING",
+     "qty": 256
+    }
+   ]
+  },
+  {
+   "id": "BRINE_TONIC",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LUSHLILAC",
+     "qty": 32
+    },
+    {
+     "id": "WET_WATER",
+     "qty": 32
+    },
+    {
+     "id": "SEA_BRINE",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "BUCKET_OF_FROGSPAWN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CONDENSED_WATER_LILY",
+     "qty": 7
+    },
+    {
+     "id": "LOTUS_WATER_ORB",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "CARROT_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CARROT_ITEM",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "CATALYST",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENDER_STONE",
+     "qty": 8
+    },
+    {
+     "id": "CRYSTAL_FRAGMENT",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "COMPACTED_MOONFLOWER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MOONFLOWER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "COMPACTED_SUNFLOWER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SUNFLOWER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "COMPACTED_WILD_ROSE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_WILD_ROSE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "COMPACTOR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COBBLESTONE",
+     "qty": 7
+    },
+    {
+     "id": "ENCHANTED_REDSTONE",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "CONCENTRATED_STONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HARD_STONE",
+     "qty": 576
+    }
+   ]
+  },
+  {
+   "id": "CONDENSED_FERMENTO",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FERMENTO",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "CONDENSED_HELIANTHUS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HELIANTHUS",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "CONDENSED_WATER_LILY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_WATER_LILY",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "CORRUPTED_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CORRUPTED_FRAGMENT",
+     "qty": 1
+    },
+    {
+     "id": "MAGMA_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "CORRUPT_SOIL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MYCELIUM",
+     "qty": 160
+    },
+    {
+     "id": "CORRUPTED_FRAGMENT",
+     "qty": 20
+    }
+   ]
+  },
+  {
+   "id": "DAEDALUS_NOTES",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MYTHOS_FRAGMENT",
+     "qty": 4
+    },
+    {
+     "id": "GRIFFIN_FEATHER",
+     "qty": 64
+    },
+    {
+     "id": "ENCHANTED_PAPER",
+     "qty": 128
+    },
+    {
+     "id": "DAEDALUS_STICK",
+     "qty": 1
+    },
+    {
+     "id": "ENCHANTED_ANCIENT_CLAW",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "DARK_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "INK_SACK",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "DISPLACED_LEECH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_BONE",
+     "qty": 64
+    },
+    {
+     "id": "HEMOGLASS",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "DWARVEN_COMPACTOR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MITHRIL",
+     "qty": 56
+    },
+    {
+     "id": "AUTO_SMELTER",
+     "qty": 1
+    },
+    {
+     "id": "SUPER_COMPACTOR_3000",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_ACACIA_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG_2",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_ANCIENT_CLAW",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ANCIENT_CLAW",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BAKED_POTATO",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_POTATO",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BIRCH_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG:2",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BLAZE_POWDER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BLAZE_ROD",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BLAZE_ROD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_BLAZE_POWDER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BONE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BONE_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_BONE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BREAD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WHEAT",
+     "qty": 60
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_BROWN_MUSHROOM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BROWN_MUSHROOM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CACTUS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_CACTUS_GREEN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CACTUS_GREEN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CACTUS",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CARROT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CARROT_ITEM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CHARCOAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 128
+    },
+    {
+     "id": "LOG",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CHARCOAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 128
+    },
+    {
+     "id": "LOG:1",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CHARCOAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 128
+    },
+    {
+     "id": "LOG:2",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CHARCOAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 128
+    },
+    {
+     "id": "LOG:3",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CHARCOAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 128
+    },
+    {
+     "id": "LOG_2",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CHARCOAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 128
+    },
+    {
+     "id": "LOG_2:1",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CLAY_BALL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CLAY_BALL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CLAY_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_CLAY_BALL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_CLOWNFISH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH:2",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COAL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COAL_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COAL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COBBLESTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COBBLESTONE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COCOA",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "INK_SACK:3",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COMPOST",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COMPOST",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COOKED_FISH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_RAW_FISH",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COOKED_MUTTON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MUTTON",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COOKED_RABBIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_RABBIT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COOKED_SALMON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_RAW_SALMON",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_COOKIE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COCOA",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_DANDELION",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "YELLOW_FLOWER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_DARK_OAK_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG_2:1",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_DIAMOND",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "DIAMOND",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_DIAMOND_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_DIAMOND",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_EGG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "EGG",
+     "qty": 144
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_EMERALD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "EMERALD",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_EMERALD_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_EMERALD",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_ENDER_PEARL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENDER_PEARL",
+     "qty": 20
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_ENDSTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENDER_STONE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_FEATHER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FEATHER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_FIG_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FIG_LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_FLINT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLINT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GHAST_TEAR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "GHAST_TEAR",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GLACITE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "GLACITE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GLOWSTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GLOWSTONE_DUST",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GLOWSTONE_DUST",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "GLOWSTONE_DUST",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GOLD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "GOLD_INGOT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GOLDEN_CARROT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_CARROT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GOLD_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GOLD",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GRILLED_PORK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_PORK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_GUNPOWDER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SULPHUR",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HARD_STONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HARD_STONE",
+     "qty": 576
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HAY_BALE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_WHEAT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HELIX_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HELIX_LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HONEYCOMB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HONEYCOMB",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HONEYCOMB_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HONEYCOMB",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HOPPER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_IRON_BLOCK",
+     "qty": 5
+    },
+    {
+     "id": "BUDGET_HOPPER",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HUGE_MUSHROOM_1",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_BROWN_MUSHROOM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_HUGE_MUSHROOM_2",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_RED_MUSHROOM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_ICE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ICE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_INK_SACK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "INK_SACK",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_IRON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "IRON_INGOT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_IRON_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_IRON",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_JUNGLE_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG:3",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_LAPIS_LAZULI",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "INK_SACK:4",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_LAPIS_LAZULI",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_LAVA_BUCKET",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_IRON",
+     "qty": 3
+    },
+    {
+     "id": "ENCHANTED_COAL_BLOCK",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_LEATHER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LEATHER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_LUSH_BERBERIS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LUSH_BERBERIS",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MAGMA_CREAM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MAGMA_CREAM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MANGROVE_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MANGROVE_LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MELON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MELON",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MELON_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MELON",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MITHRIL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MITHRIL_ORE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MOONFLOWER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MOONFLOWER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MUTTON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MUTTON",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MYCELIUM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MYCEL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_MYCELIUM_CUBE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MYCELIUM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_NETHERRACK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "NETHERRACK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_NETHER_STALK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "NETHER_STALK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_OAK_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_OBSIDIAN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "OBSIDIAN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PACKED_ICE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_ICE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PAPER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SUGAR_CANE",
+     "qty": 192
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_POISONOUS_POTATO",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "POISONOUS_POTATO",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_POPPY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RED_ROSE",
+     "qty": 576
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PORK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PORK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_POTATO",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "POTATO_ITEM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PRISMARINE_CRYSTALS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PRISMARINE_CRYSTALS",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PRISMARINE_SHARD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PRISMARINE_SHARD",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PUFFERFISH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH:3",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_PUMPKIN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PUMPKIN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_QUARTZ",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "QUARTZ",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_QUARTZ_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_QUARTZ",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RABBIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RABBIT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RABBIT_FOOT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RABBIT_FOOT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RABBIT_HIDE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RABBIT_HIDE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RAW_BEEF",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_BEEF",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RAW_CHICKEN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_CHICKEN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RAW_FISH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RAW_SALMON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH:1",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_REDSTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "REDSTONE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_REDSTONE_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_REDSTONE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_REDSTONE_LAMP",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_REDSTONE",
+     "qty": 128
+    },
+    {
+     "id": "ENCHANTED_GLOWSTONE_DUST",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RED_MUSHROOM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RED_MUSHROOM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RED_SAND",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SAND:1",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RED_SAND_CUBE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_RED_SAND",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_ROTTEN_FLESH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROTTEN_FLESH",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_RUBY_VEILSHROOM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RUBY_VEILSHROOM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SAND",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SAND",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SEA_LUMIES",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SEA_LUMIES",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SEEDS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SEEDS",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SHARK_FIN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SHARK_FIN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SLIME_BALL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SLIME_BALL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SLIME_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SLIME_BALL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SNOW_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SNOW_BLOCK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SPIDER_EYE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SPIDER_EYE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SPONGE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SPONGE",
+     "qty": 40
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SPRUCE_LOG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG:1",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_STRING",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "STRING",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SUGAR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SUGAR_CANE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SUGAR_CANE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SUGAR",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SULPHUR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SULPHUR_ORE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SULPHUR_CUBE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SULPHUR",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_SUNFLOWER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "DOUBLE_PLANT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_TENDER_WOOD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "TENDER_WOOD",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_TITANIUM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "TITANIUM_ORE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_TUNGSTEN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "TUNGSTEN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_TURBO_GOURD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "TURBO_GOURD",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_UMBER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "UMBER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_VINESAP",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "VINESAP",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_WATER_LILY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WATER_LILY",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_WET_SPONGE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SPONGE",
+     "qty": 40
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_WHEAT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WHEAT",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_WILD_ROSE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WILD_ROSE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENCHANTED_WOOL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WOOL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "ENTROPY_SUPPRESSOR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CHILI_PEPPER",
+     "qty": 32
+    },
+    {
+     "id": "HEAVY_GABAGOOL",
+     "qty": 16
+    },
+    {
+     "id": "KELVIN_INVERTER",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "EXALTED_LUSHLILAC_BONBON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LUSHLILAC",
+     "qty": 64
+    },
+    {
+     "id": "ENCHANTED_SEA_LUMIES",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "FAMILY_SIZED_POT_OF_HONEYCOMB",
+   "count": 8,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HONEYCOMB",
+     "qty": 8
+    },
+    {
+     "id": "ENCHANTED_HELIX_LOG",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "FEAST_BURGER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HAY_BALE",
+     "qty": 24
+    },
+    {
+     "id": "DEEPFRIES",
+     "qty": 12
+    },
+    {
+     "id": "FEASTFUNGUS",
+     "qty": 12
+    },
+    {
+     "id": "CORNUCOPIA",
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "FIGSTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_FIG_LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "FINE_AMBER_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_AMBER_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_AMETHYST_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_AMETHYST_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_AQUAMARINE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_AQUAMARINE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_CITRINE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_CITRINE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_JADE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_JADE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_JASPER_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_JASPER_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_ONYX_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_ONYX_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_OPAL_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_OPAL_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_PERIDOT_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_PERIDOT_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_RUBY_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_RUBY_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_SAPPHIRE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_SAPPHIRE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FINE_TOPAZ_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLAWED_TOPAZ_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FISH_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH:1",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_AMBER_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_AMBER_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_AMETHYST_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_AMETHYST_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_AQUAMARINE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_AQUAMARINE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_CITRINE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_CITRINE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_JADE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_JADE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_JASPER_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_JASPER_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_ONYX_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_ONYX_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_OPAL_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_OPAL_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_PERIDOT_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_PERIDOT_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_RUBY_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_RUBY_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_SAPPHIRE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_SAPPHIRE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWED_TOPAZ_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ROUGH_TOPAZ_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_AMBER_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_AMBER_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_AMETHYST_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_AMETHYST_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_AQUAMARINE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_AQUAMARINE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_CITRINE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_CITRINE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_JADE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_JADE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_JASPER_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_JASPER_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_ONYX_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_ONYX_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_OPAL_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_OPAL_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_PERIDOT_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_PERIDOT_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_RUBY_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_RUBY_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_SAPPHIRE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_SAPPHIRE_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLAWLESS_TOPAZ_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FINE_TOPAZ_GEM",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "FLYCATCHER_UPGRADE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "TARANTULA_SILK",
+     "qty": 102
+    },
+    {
+     "id": "FLY_SWATTER",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "FRAGRANCED_BROWN_MUSHROOM_PASTE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FEASTFUNGUS",
+     "qty": 2
+    },
+    {
+     "id": "ENCHANTED_HUGE_MUSHROOM_1",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "FUEL_GABAGOOL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CRUDE_GABAGOOL",
+     "qty": 24
+    },
+    {
+     "id": "SULPHURIC_COAL",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "FUEL_GABAGOOL",
+   "count": 8,
+   "inputs": [
+    {
+     "id": "SULPHURIC_COAL",
+     "qty": 8
+    },
+    {
+     "id": "VERY_CRUDE_GABAGOOL",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "FULL_CHUM_BUCKET",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CHUM",
+     "qty": 10
+    },
+    {
+     "id": "EMPTY_CHUM_BUCKET",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "FULL_JAW_FANGING_KIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HEMOGLASS",
+     "qty": 32
+    },
+    {
+     "id": "ENCHANTED_REDSTONE_BLOCK",
+     "qty": 3
+    },
+    {
+     "id": "ENCHANTED_BONE_BLOCK",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "FUN_SIZED_POT_OF_HONEYCOMB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HONEYCOMB",
+     "qty": 64
+    },
+    {
+     "id": "HELIX_LOG",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "GEOMETRIC_ODDITY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "INK_SACK",
+     "qty": 32
+    },
+    {
+     "id": "RUSTY_COIN",
+     "qty": 16
+    },
+    {
+     "id": "REVERSE_REFORGE_STONE_CORE",
+     "qty": 1
+    },
+    {
+     "id": "FROGCOIN",
+     "qty": 8
+    },
+    {
+     "id": "TREASURE_BAIT",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "GOLDEN_TOOTH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WOLF_TOOTH",
+     "qty": 128
+    },
+    {
+     "id": "ENCHANTED_GOLD",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "GREAT_CARROT_CANDY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_CARROT",
+     "qty": 320
+    },
+    {
+     "id": "SIMPLE_CARROT_CANDY",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "GREAT_WHITE_TOOTH_MEAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "GREAT_WHITE_SHARK_TOOTH",
+     "qty": 4
+    },
+    {
+     "id": "ENCHANTED_BONE",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "HASHBROWN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "DEEPFRIES",
+     "qty": 12
+    },
+    {
+     "id": "SUNFLOWER_OIL",
+     "qty": 8
+    },
+    {
+     "id": "ENCHANTED_BAKED_POTATO",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "HAY_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "WHEAT",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "HEAVY_GABAGOOL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FUEL_GABAGOOL",
+     "qty": 24
+    },
+    {
+     "id": "SULPHURIC_COAL",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "HELIXIS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HELIX_LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "HEMOBOMB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HEMOGLASS",
+     "qty": 15
+    }
+   ]
+  },
+  {
+   "id": "HEMOGLASS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HEMOVIBE",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "HORNS_OF_TORMENT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MUTTON",
+     "qty": 192
+    },
+    {
+     "id": "HORN_OF_TAURUS",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "HOTSPOT_BAIT",
+   "count": 32,
+   "inputs": [
+    {
+     "id": "ENCHANTED_PUFFERFISH",
+     "qty": 1
+    },
+    {
+     "id": "SCORCHED_CRAB_STICK",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "HOTSPOT_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HALF_EATEN_MUSHROOM",
+     "qty": 64
+    },
+    {
+     "id": "SCORCHED_CRAB_STICK",
+     "qty": 8
+    },
+    {
+     "id": "FRIED_FEATHER",
+     "qty": 64
+    },
+    {
+     "id": "BROKEN_RADAR",
+     "qty": 8
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    },
+    {
+     "id": "SINGED_POWDER",
+     "qty": 8
+    },
+    {
+     "id": "INK_SPLAT",
+     "qty": 16
+    },
+    {
+     "id": "BLUE_RING",
+     "qty": 8
+    },
+    {
+     "id": "SEARED_ESCARGOT",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "HOT_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BLAZE_ASHES",
+     "qty": 1
+    },
+    {
+     "id": "MAGMA_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "HUGE_MUSHROOM_1",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BROWN_MUSHROOM",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "HUGE_MUSHROOM_2",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RED_MUSHROOM",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "HYPERGOLIC_GABAGOOL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "HEAVY_GABAGOOL",
+     "qty": 12
+    },
+    {
+     "id": "SULPHURIC_COAL",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "ICE_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ICE",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "INFERNO_APEX",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "INFERNO_VERTEX",
+     "qty": 64
+    },
+    {
+     "id": "MOLTEN_POWDER",
+     "qty": 64
+    },
+    {
+     "id": "HYPERGOLIC_IONIZED_CERAMICS",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "INFERNO_VERTEX",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MOLTEN_POWDER",
+     "qty": 64
+    },
+    {
+     "id": "HYPERGOLIC_IONIZED_CERAMICS",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "id": "JACOBS_PARTICIPATION_MEDAL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "BOTROOT",
+     "qty": 32
+    },
+    {
+     "id": "JACOBS_TICKET",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "JALAPENO_BOOK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_PAPER",
+     "qty": 3
+    },
+    {
+     "id": "STUFFED_CHILI_PEPPER",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "JUMBO_POT_OF_HONEYCOMB",
+   "count": 8,
+   "inputs": [
+    {
+     "id": "ENCHANTED_HONEYCOMB",
+     "qty": 16
+    },
+    {
+     "id": "HELIXIS",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "LARGE_ENCHANTED_CHEST",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_OAK_LOG",
+     "qty": 256
+    },
+    {
+     "id": "MEDIUM_ENCHANTED_CHEST",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "LAVA_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MAGMA_FISH_SILVER",
+     "qty": 32
+    },
+    {
+     "id": "THUNDER_SHARDS",
+     "qty": 2
+    },
+    {
+     "id": "MOOGMA_PELT",
+     "qty": 64
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    },
+    {
+     "id": "LUMP_OF_MAGMA",
+     "qty": 64
+    },
+    {
+     "id": "CUP_OF_BLOOD",
+     "qty": 32
+    },
+    {
+     "id": "HORN_OF_TAURUS",
+     "qty": 16
+    },
+    {
+     "id": "FLAMING_HEART",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "LEATHER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RABBIT_HIDE",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "LESSER_SOULFLOW_ENGINE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "NULL_OVOID",
+     "qty": 6
+    },
+    {
+     "id": "ENCHANTED_EYE_OF_ENDER",
+     "qty": 48
+    },
+    {
+     "id": "ENCHANTED_IRON_BLOCK",
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "LIGHT_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PRISMARINE_CRYSTALS",
+     "qty": 2
+    },
+    {
+     "id": "RAW_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "LOTUS_DIAMOND",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOTUS_GOLD",
+     "qty": 20
+    }
+   ]
+  },
+  {
+   "id": "LOTUS_GOLD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOTUS_SILVER",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "LOTUS_SILVER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOTUS",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "LOTUS_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FROGCOIN",
+     "qty": 32
+    },
+    {
+     "id": "REVERSE_REFORGE_STONE_CORE",
+     "qty": 8
+    },
+    {
+     "id": "LOTUS_GOLD",
+     "qty": 16
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    },
+    {
+     "id": "UNLUCKY_DOUBLOON",
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "LUSHLILAC_BONBON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LUSHLILAC",
+     "qty": 4
+    },
+    {
+     "id": "SEA_LUMIES",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "MAGMA_FISH_DIAMOND",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MAGMA_FISH_GOLD",
+     "qty": 20
+    }
+   ]
+  },
+  {
+   "id": "MAGMA_FISH_GOLD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MAGMA_FISH_SILVER",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "MAGMA_FISH_SILVER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MAGMA_FISH",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "MANGCORE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MANGROVE_LOG",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "MANGROVE_GEM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MANGROVE_LOG",
+     "qty": 144
+    }
+   ]
+  },
+  {
+   "id": "MARSHROOM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "STRETCHING_STICKS",
+     "qty": 64
+    },
+    {
+     "id": "ENCHANTED_VINESAP",
+     "qty": 4
+    },
+    {
+     "id": "WET_WATER",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "MEDIUM_ENCHANTED_CHEST",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_OAK_LOG",
+     "qty": 8
+    },
+    {
+     "id": "SMALL_ENCHANTED_CHEST",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "MELON_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MELON",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "METEOR_SHARD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SILVER_FANG",
+     "qty": 40
+    },
+    {
+     "id": "STARFALL",
+     "qty": 20
+    },
+    {
+     "id": "TENTACLE_MEAT",
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "MINION_EXPANDER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_QUARTZ",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_REDSTONE",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "MINNOW_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "MITHRIL_INFUSION",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MITHRIL",
+     "qty": 512
+    },
+    {
+     "id": "MAGMA_BUCKET",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "MIXED_MITE_GEL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "MITE_GEL",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "MOLTEN_POWDER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "DERELICT_ASHE",
+     "qty": 128
+    },
+    {
+     "id": "AMALGAMATED_CRIMSONITE_NEW",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "MOONDEW",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CRYSTALIZED_MOONLIGHT",
+     "qty": 2
+    },
+    {
+     "id": "ENCHANTED_ENDSTONE",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "MOONSTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COMPACTED_MOONFLOWER",
+     "qty": 8
+    },
+    {
+     "id": "FINE_AMETHYST_GEM",
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "MUTANT_NETHER_STALK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_NETHER_STALK",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "NULL_BLADE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "NULL_OVOID",
+     "qty": 64
+    },
+    {
+     "id": "NULL_EDGE",
+     "qty": 3
+    },
+    {
+     "id": "ENCHANTED_QUARTZ_BLOCK",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "NULL_EDGE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MITHRIL",
+     "qty": 192
+    },
+    {
+     "id": "NULL_ATOM",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "id": "NULL_OVOID",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "NULL_SPHERE",
+     "qty": 128
+    },
+    {
+     "id": "ENCHANTED_OBSIDIAN",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "OBSIDIAN_TABLET",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_OBSIDIAN",
+     "qty": 192
+    },
+    {
+     "id": "SUMMONING_EYE",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "OCEANDY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LUSHLILAC",
+     "qty": 4
+    },
+    {
+     "id": "WET_WATER",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "OMEGA_EGG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SUPER_EGG",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "PACKED_ICE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ICE",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "POLISHED_PUMPKIN",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_PUMPKIN",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "POTTED_CACTUS",
+   "count": 60,
+   "inputs": [
+    {
+     "id": "THORNSHADE",
+     "qty": 1
+    },
+    {
+     "id": "CACTUS_FLOWER",
+     "qty": 2
+    },
+    {
+     "id": "ENCHANTED_CACTUS",
+     "qty": 1
+    },
+    {
+     "id": "ENCHANTED_CLAY_BLOCK",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "PRECURSOR_APPARATUS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CONTROL_SWITCH",
+     "qty": 1
+    },
+    {
+     "id": "ELECTRON_TRANSMITTER",
+     "qty": 1
+    },
+    {
+     "id": "FTX_3070",
+     "qty": 1
+    },
+    {
+     "id": "ROBOTRON_REFLECTOR",
+     "qty": 1
+    },
+    {
+     "id": "SUPERLITE_MOTOR",
+     "qty": 1
+    },
+    {
+     "id": "SYNTHETIC_HEART",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "PRESUMED_GALLON_OF_RED_PAINT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COBBLESTONE",
+     "qty": 32
+    },
+    {
+     "id": "HEMOGLASS",
+     "qty": 32
+    },
+    {
+     "id": "ENCHANTED_DARK_OAK_LOG",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "PRICKLY_CREEPER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CACTUS_FLOWER",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_CACTUS",
+     "qty": 7
+    },
+    {
+     "id": "ENCHANTED_GUNPOWDER",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "PRICKLY_KISS",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_WILD_ROSE",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "id": "PRIME_LUSHLILAC_BONBON",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SEA_LUMIES",
+     "qty": 64
+    },
+    {
+     "id": "LUSHLILAC",
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "PUMPKIN_BOMB",
+   "count": 32,
+   "inputs": [
+    {
+     "id": "GREEN_CANDY",
+     "qty": 8
+    },
+    {
+     "id": "PUMPKIN_GUTS",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "REHEATED_GUMMY_POLAR_BEAR",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CHILI_PEPPER",
+     "qty": 4
+    },
+    {
+     "id": "ENCHANTED_SLIME_BALL",
+     "qty": 4
+    },
+    {
+     "id": "ENCHANTED_SNOW_BLOCK",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "REVENANT_VISCERA",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "REVENANT_FLESH",
+     "qty": 128
+    },
+    {
+     "id": "ENCHANTED_STRING",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "ROYAL_JELLY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FLORAL_GELATIN",
+     "qty": 128
+    },
+    {
+     "id": "JELLY",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "SEARING_STONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MAGMA_CREAM",
+     "qty": 50
+    },
+    {
+     "id": "MAGMA_CHUNK",
+     "qty": 50
+    },
+    {
+     "id": "ENCHANTED_NETHERRACK",
+     "qty": 30
+    }
+   ]
+  },
+  {
+   "id": "SHARK_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SHARK_FIN",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "SHARK_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SHARK_FIN",
+     "qty": 4
+    },
+    {
+     "id": "GREAT_WHITE_SHARK_TOOTH",
+     "qty": 1
+    },
+    {
+     "id": "BLUE_SHARK_TOOTH",
+     "qty": 6
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    },
+    {
+     "id": "NURSE_SHARK_TOOTH",
+     "qty": 12
+    },
+    {
+     "id": "TIGER_SHARK_TOOTH",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "SHINY_PRISM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GLOWSTONE_DUST",
+     "qty": 80
+    },
+    {
+     "id": "GAZING_PEARL",
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "id": "SILVER_FANG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GHAST_TEAR",
+     "qty": 25
+    }
+   ]
+  },
+  {
+   "id": "SIL_EX",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CONCENTRATED_STONE",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "SIMPLE_CARROT_CANDY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CARROT_ITEM",
+     "qty": 576
+    }
+   ]
+  },
+  {
+   "id": "SMALL_ENCHANTED_CHEST",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "LOG",
+     "qty": 64
+    }
+   ]
+  },
+  {
+   "id": "SNOW_BLOCK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "SNOW_BALL",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "id": "SOULFLOW",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_SOULFLOW",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "SOULFLOW_ENGINE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "NULL_ATOM",
+     "qty": 2
+    },
+    {
+     "id": "LESSER_SOULFLOW_ENGINE",
+     "qty": 4
+    },
+    {
+     "id": "NULL_OVOID",
+     "qty": 64
+    },
+    {
+     "id": "REFINED_TITANIUM",
+     "qty": 12
+    }
+   ]
+  },
+  {
+   "id": "SPIKED_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH:3",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "SPOOKY_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PUMPKIN",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "SPOOKY_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "PURPLE_CANDY",
+     "qty": 64
+    },
+    {
+     "id": "SOUL_FRAGMENT",
+     "qty": 1
+    },
+    {
+     "id": "WEREWOLF_SKIN",
+     "qty": 24
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "STUFFED_CHILI_PEPPER",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CHILI_PEPPER",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "SULPHURIC_COAL",
+   "count": 4,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COAL",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_SULPHUR",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "SUNFLOWER_OIL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SUNFLOWER",
+     "qty": 9
+    }
+   ]
+  },
+  {
+   "id": "SUNSTONE",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "COMPACTED_SUNFLOWER",
+     "qty": 8
+    },
+    {
+     "id": "FINE_TOPAZ_GEM",
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "id": "SUPERB_CARROT_CANDY",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_GOLDEN_CARROT",
+     "qty": 24
+    },
+    {
+     "id": "GREAT_CARROT_CANDY",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "SUPER_COMPACTOR_3000",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COBBLESTONE",
+     "qty": 224
+    },
+    {
+     "id": "COMPACTOR",
+     "qty": 1
+    },
+    {
+     "id": "ENCHANTED_REDSTONE",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "SUPER_EGG",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_EGG",
+     "qty": 144
+    }
+   ]
+  },
+  {
+   "id": "TARANTULA_SILK",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "TARANTULA_WEB",
+     "qty": 128
+    },
+    {
+     "id": "ENCHANTED_FLINT",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "TESSELLATED_ENDER_PEARL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
+     "qty": 32
+    },
+    {
+     "id": "ABSOLUTE_ENDER_PEARL",
+     "qty": 80
+    }
+   ]
+  },
+  {
+   "id": "TURBO_GOURD",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "AGGOURDIAN",
+     "qty": 2
+    },
+    {
+     "id": "GLOOMGOURD",
+     "qty": 2
+    },
+    {
+     "id": "SQUASH",
+     "qty": 2
+    },
+    {
+     "id": "POLISHED_PUMPKIN",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "UNALLOYED_SPEED",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_SUGAR",
+     "qty": 512
+    },
+    {
+     "id": "CANE_KNOT",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "VEILSHROOM_BUNCH",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_RUBY_VEILSHROOM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "VERY_CRUDE_GABAGOOL",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "CRUDE_GABAGOOL",
+     "qty": 192
+    }
+   ]
+  },
+  {
+   "id": "WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_COOKED_FISH",
+     "qty": 1
+    },
+    {
+     "id": "ENCHANTED_SPONGE",
+     "qty": 8
+    },
+    {
+     "id": "ENCHANTED_RAW_SALMON",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_PRISMARINE_SHARD",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_WATER_LILY",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_PRISMARINE_CRYSTALS",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_CLAY_BALL",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_PUFFERFISH",
+     "qty": 16
+    },
+    {
+     "id": "ENCHANTED_CLOWNFISH",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "id": "WHALE_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "FISH_BAIT",
+     "qty": 1
+    },
+    {
+     "id": "LIGHT_BAIT",
+     "qty": 1
+    },
+    {
+     "id": "DARK_BAIT",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "WHALE_BAIT",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "RAW_FISH",
+     "qty": 4
+    },
+    {
+     "id": "INK_SACK",
+     "qty": 1
+    },
+    {
+     "id": "RAW_FISH:1",
+     "qty": 1
+    },
+    {
+     "id": "PRISMARINE_CRYSTALS",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "id": "WHEAT",
+   "count": 9,
+   "inputs": [
+    {
+     "id": "HAY_BLOCK",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "WHIPPED_MAGMA_CREAM",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ENCHANTED_MAGMA_CREAM",
+     "qty": 160
+    }
+   ]
+  },
+  {
+   "id": "WINTER_WATER_ORB",
+   "count": 1,
+   "inputs": [
+    {
+     "id": "ICE_HUNK",
+     "qty": 128
+    },
+    {
+     "id": "ENCHANTED_SNOW_BLOCK",
+     "qty": 64
+    },
+    {
+     "id": "WHITE_GIFT",
+     "qty": 64
+    },
+    {
+     "id": "WATER_ORB",
+     "qty": 1
+    },
+    {
+     "id": "GREEN_GIFT",
+     "qty": 16
+    },
+    {
+     "id": "BLUE_ICE_HUNK",
+     "qty": 32
+    }
+   ]
+  },
+  {
+   "id": "WORM_BAIT",
+   "count": 16,
+   "inputs": [
+    {
+     "id": "WORM_MEMBRANE",
+     "qty": 1
+    },
+    {
+     "id": "CLAY_BALL",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

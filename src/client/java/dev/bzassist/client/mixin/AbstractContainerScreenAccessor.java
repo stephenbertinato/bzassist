@@ -13,4 +13,7 @@ public interface AbstractContainerScreenAccessor {
 
 	@Accessor("topPos")
 	int bzassist$topPos();
+
+	@Accessor("imageWidth")
+	int bzassist$imageWidth();
 }

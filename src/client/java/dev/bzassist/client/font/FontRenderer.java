@@ -47,7 +47,15 @@ public final class FontRenderer {
 
 	/** A reusable text batch. Call {@link Batch#reset()} before filling it for a new frame. */
 	public static Batch batch() {
-		return new Batch();
+		return new Batch(null);
+	}
+
+	/**
+	 * A batch bound to a specific font, used for the Lucide icon font so icons rasterise at their own
+	 * pixel sizes instead of the UI text face.
+	 */
+	public static Batch batch(TtfFont font) {
+		return new Batch(font);
 	}
 
 	/** Draws {@code text} and returns the x where the next character would start (GUI pixels). */
@@ -62,7 +70,7 @@ public final class FontRenderer {
 	 */
 	public static float draw(GuiGraphicsExtractor graphics, String text, float x, float baselineY,
 			float sizeGuiPx, int argb, float tracking) {
-		Batch batch = new Batch();
+		Batch batch = new Batch(null);
 		float end = batch.draw(text, x, baselineY, sizeGuiPx, argb, tracking);
 		batch.submit(graphics);
 		return end;
@@ -113,26 +121,32 @@ public final class FontRenderer {
 	public static final class Batch {
 		private final List<ColorBatch> batches = new ArrayList<>(8);
 		private final List<FaceEntry> faces = new ArrayList<>(4);
+		private final TtfFont boundFont;
 		private GlyphAtlas atlas;
 		private TextureSetup texture;
 		private int guiScale;
 		private float toGui;
 
-		private Batch() {
+		private Batch(TtfFont font) {
+			this.boundFont = font;
 		}
 
-		/** Clears the previous frame's glyphs but keeps the batch object reusable. */
-		public void reset() {
-			for (ColorBatch batch : batches) {
-				batch.reset();
-			}
+		private TtfFont font() {
+			return boundFont != null ? boundFont : Fonts.defaultFont();
+		}
 
+		/**
+		 * Clears the previous frame's glyphs. Colour batches are recreated because the overlay fades
+		 * every text colour each frame; retaining one batch per intermediate alpha would grow forever.
+		 */
+		public void reset() {
+			batches.clear();
 			atlas = null;
 		}
 
 		/** Adds one string to the batch and returns the pen x after it. */
 		public float draw(String text, float x, float baselineY, float sizeGuiPx, int argb, float tracking) {
-			TtfFont font = Fonts.defaultFont();
+			TtfFont font = font();
 
 			if (font == null || text.isEmpty()) {
 				return x;

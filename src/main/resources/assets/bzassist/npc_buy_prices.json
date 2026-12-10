@@ -1,0 +1,329 @@
+{
+ "source": "Hypixel SkyBlock Wiki: Bazaar/Profits NPC Buy Cost table",
+ "offers": [
+  {
+   "item": "ROTTEN_FLESH",
+   "npc": "Combat Merchant",
+   "price": 8,
+   "stock": 640
+  },
+  {
+   "item": "BONE",
+   "npc": "Combat Merchant",
+   "price": 8,
+   "stock": 640
+  },
+  {
+   "item": "SULPHUR",
+   "npc": "Combat Merchant",
+   "price": 10,
+   "stock": 640
+  },
+  {
+   "item": "STRING",
+   "npc": "Combat Merchant",
+   "price": 10,
+   "stock": 640
+  },
+  {
+   "item": "SLIME_BALL",
+   "npc": "Combat Merchant",
+   "price": 14,
+   "stock": 640
+  },
+  {
+   "item": "LOG",
+   "npc": "Lumber Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "LOG_2:1",
+   "npc": "Lumber Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "LOG:3",
+   "npc": "Lumber Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "LOG_2",
+   "npc": "Lumber Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "LOG:1",
+   "npc": "Lumber Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "LOG:2",
+   "npc": "Lumber Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "COBBLESTONE",
+   "npc": "Mining Merchant",
+   "price": 3,
+   "stock": 640
+  },
+  {
+   "item": "COAL",
+   "npc": "Mining Merchant",
+   "price": 4,
+   "stock": 640
+  },
+  {
+   "item": "IRON_INGOT",
+   "npc": "Mining Merchant",
+   "price": 5.5,
+   "stock": 640
+  },
+  {
+   "item": "GOLD_INGOT",
+   "npc": "Mining Merchant",
+   "price": 6,
+   "stock": 640
+  },
+  {
+   "item": "MELON",
+   "npc": "Farm Merchant",
+   "price": 2,
+   "stock": 640
+  },
+  {
+   "item": "WHEAT",
+   "npc": "Farm Merchant",
+   "price": 2.33,
+   "stock": 640
+  },
+  {
+   "item": "POTATO_ITEM",
+   "npc": "Farm Merchant",
+   "price": 2.33,
+   "stock": 640
+  },
+  {
+   "item": "CARROT_ITEM",
+   "npc": "Farm Merchant",
+   "price": 2.33,
+   "stock": 640
+  },
+  {
+   "item": "SAND",
+   "npc": "Farm Merchant",
+   "price": 4,
+   "stock": 640
+  },
+  {
+   "item": "INK_SACK:3",
+   "npc": "Farm Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "SUGAR_CANE",
+   "npc": "Farm Merchant",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "PUMPKIN",
+   "npc": "Farm Merchant",
+   "price": 8,
+   "stock": 640
+  },
+  {
+   "item": "RED_MUSHROOM",
+   "npc": "Farm Merchant",
+   "price": 12,
+   "stock": 640
+  },
+  {
+   "item": "BROWN_MUSHROOM",
+   "npc": "Farm Merchant",
+   "price": 12,
+   "stock": 640
+  },
+  {
+   "item": "NETHER_STALK",
+   "npc": "Alchemist",
+   "price": 10,
+   "stock": 640
+  },
+  {
+   "item": "RABBIT_FOOT",
+   "npc": "Alchemist",
+   "price": 10,
+   "stock": 640
+  },
+  {
+   "item": "SPIDER_EYE",
+   "npc": "Alchemist",
+   "price": 12,
+   "stock": 640
+  },
+  {
+   "item": "MAGMA_CREAM",
+   "npc": "Alchemist",
+   "price": 20,
+   "stock": 640
+  },
+  {
+   "item": "GHAST_TEAR",
+   "npc": "Alchemist",
+   "price": 200,
+   "stock": 640
+  },
+  {
+   "item": "GHAST_TEAR",
+   "npc": "Ulyn",
+   "price": 200,
+   "stock": 640
+  },
+  {
+   "item": "GHAST_TEAR",
+   "npc": "An",
+   "price": 200,
+   "stock": 640
+  },
+  {
+   "item": "SAND",
+   "npc": "Builder",
+   "price": 1,
+   "stock": 640
+  },
+  {
+   "item": "ICE",
+   "npc": "Builder",
+   "price": 1,
+   "stock": 640
+  },
+  {
+   "item": "PACKED_ICE",
+   "npc": "Builder",
+   "price": 9,
+   "stock": 640
+  },
+  {
+   "item": "ENCHANTED_QUARTZ",
+   "npc": "Builder",
+   "price": 1280,
+   "stock": 16
+  },
+  {
+   "item": "GRAVEL",
+   "npc": "Pat",
+   "price": 4.33,
+   "stock": 640
+  },
+  {
+   "item": "FLINT",
+   "npc": "Pat",
+   "price": 6,
+   "stock": 640
+  },
+  {
+   "item": "IRON_INGOT",
+   "npc": "Iron Forger",
+   "price": 5,
+   "stock": 640
+  },
+  {
+   "item": "GOLD_INGOT",
+   "npc": "Gold Forger",
+   "price": 5.5,
+   "stock": 640
+  },
+  {
+   "item": "ENDER_STONE",
+   "npc": "Pearl Dealer",
+   "price": 10,
+   "stock": 640
+  },
+  {
+   "item": "OBSIDIAN",
+   "npc": "Pearl Dealer",
+   "price": 50,
+   "stock": 640
+  },
+  {
+   "item": "MINNOW_BAIT",
+   "npc": "Fishing Merchant",
+   "price": 15,
+   "stock": 640
+  },
+  {
+   "item": "RAW_FISH",
+   "npc": "Fishing Merchant",
+   "price": 10,
+   "stock": 640
+  },
+  {
+   "item": "GRAND_EXP_BOTTLE",
+   "npc": "Mage Emissary",
+   "price": 5000,
+   "stock": 640
+  },
+  {
+   "item": "SHARD_VIPER",
+   "npc": "Kiara",
+   "price": 100000,
+   "stock": 10
+  },
+  {
+   "item": "SHARD_CROCODILE",
+   "npc": "Kiara",
+   "price": 300000,
+   "stock": 6
+  },
+  {
+   "item": "SHARD_EEL",
+   "npc": "Kiara",
+   "price": 350000,
+   "stock": 6
+  },
+  {
+   "item": "SHARD_GECKO",
+   "npc": "Kiara",
+   "price": 600000,
+   "stock": 4
+  },
+  {
+   "item": "SHARD_RED_PANDA",
+   "npc": "Sanger",
+   "price": 250000,
+   "stock": 10
+  },
+  {
+   "item": "SHARD_OSEDAX",
+   "npc": "Sanger",
+   "price": 250000,
+   "stock": 10
+  },
+  {
+   "item": "SHARD_BLACK_WIDOW",
+   "npc": "Sanger",
+   "price": 500000,
+   "stock": 6
+  },
+  {
+   "item": "SHARD_BADGER",
+   "npc": "Sanger",
+   "price": 500000,
+   "stock": 6
+  },
+  {
+   "item": "SHARD_WOLVERINE",
+   "npc": "Sanger",
+   "price": 750000,
+   "stock": 4
+  }
+ ]
+}

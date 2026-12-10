@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.Locale;
 
 import dev.bzassist.BzAssist;
+import dev.bzassist.client.bazaar.BazaarConfig;
 import dev.bzassist.client.bazaar.Flip;
 import dev.bzassist.client.bazaar.ItemNames;
 import dev.bzassist.client.bazaar.OptimizerService;
@@ -61,6 +62,13 @@ public final class SignAutofill {
 	}
 
 	private static void tick() {
+		if (!BazaarConfig.autoSign()) {
+			if (pendingTicks > 0) {
+				clearPending();
+			}
+			return;
+		}
+
 		if (pendingTicks > 0 && --pendingTicks == 0) {
 			clearPending();
 		}
@@ -86,6 +94,10 @@ public final class SignAutofill {
 	}
 
 	private static void onMouseClick(AbstractContainerScreen<?> container, String title, MouseButtonEvent event) {
+		if (!BazaarConfig.autoSign()) {
+			return;
+		}
+
 		Slot slot = slotAt(container, event.x(), event.y());
 
 		if (slot == null || slot.getItem().isEmpty()) {
@@ -123,6 +135,11 @@ public final class SignAutofill {
 	}
 
 	private static void fill(AbstractSignEditScreen sign) {
+		if (!BazaarConfig.autoSign()) {
+			clearPending();
+			return;
+		}
+
 		if (pendingTicks <= 0 || pendingProductId == null || pendingKind == null) {
 			return;
 		}

@@ -18,6 +18,7 @@ import net.minecraft.world.inventory.Slot;
  */
 public final class BazaarScreenTracker {
 	private static boolean open;
+	private static boolean panelOpen;
 	private static boolean inBazaar;
 	private static Screen scannedScreen;
 	private static boolean scannedLooks;
@@ -32,6 +33,14 @@ public final class BazaarScreenTracker {
 
 	public static boolean isOpen() {
 		return open;
+	}
+
+	/**
+	 * The flip panel is a {@link Screen}, not a container, so the tracker would stop the feed while it
+	 * is up. Pinning keeps the API polling; the panel sets this from {@code added}/{@code removed}.
+	 */
+	public static void setPanelOpen(boolean value) {
+		panelOpen = value;
 	}
 
 	private static void tick() {
@@ -62,7 +71,7 @@ public final class BazaarScreenTracker {
 		}
 		// A sign or chat screen is not a container: keep inBazaar so closing it returns to the panel.
 
-		setOpen(nextOpen);
+		setOpen(nextOpen || panelOpen);
 
 		// The optimizer only needs purse/inventory while its panel can be visible. Keeping the
 		// scoreboard and inventory scans off the normal HUD path avoids idle client-tick work.
