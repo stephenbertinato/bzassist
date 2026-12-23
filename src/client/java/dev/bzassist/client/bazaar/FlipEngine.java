@@ -13,8 +13,10 @@ import java.util.List;
  *
  * <p><strong>Sizing.</strong> The recommendation is the largest order that still clears inside the
  * configured target fill time, subject to the purse, free inventory, a notional cap and a unit cap.
- * That is intentionally a cap, not an interior optimum: under the fill model, profit per hour rises
- * with quantity, so the useful question is "how much can I place without the order becoming slow?"</p>
+ * It is also capped at what can fill before the next undercut: a larger order would sit behind a
+ * cheaper price, need relists, and spend daily limit without filling. That is intentionally a cap,
+ * not an interior optimum: under the fill model, profit per hour rises with quantity, so the useful
+ * question is "how much can I place without the order becoming slow or undercut?"</p>
  */
 public final class FlipEngine {
 	private static final double TICK = 0.1;
@@ -50,9 +52,6 @@ public final class FlipEngine {
 
 	/** Coins of order value one order may commit. */
 	private static final double MAX_ORDER_COINS = 60.0E6;
-
-	/** Ceiling on relists per side, so a pathological book cannot overflow the count. */
-	private static final double MAX_RELISTS = 200.0;
 
 	private FlipEngine() {
 	}
@@ -155,17 +154,36 @@ public final class FlipEngine {
 				/ (1.0 / perHourBid + 1.0 / perHourAsk);
 		double coinCap = MAX_ORDER_COINS / Math.max(1.0, buyPrice + sellPrice);
 
-		long units = (long) Math.floor(Math.min(Math.min(affordable, holdable), Math.min(targetUnits, coinCap)));
+		// An order larger than the flow before the next undercut sits behind a cheaper price. Size to
+		// what can fill first; relisting the remainder spends daily limit and rarely catches up.
+		double queueBid = queued(product.bids(), buyPrice, true);
+		double queueAsk = queued(product.asks(), sellPrice, false);
+		double undercutBid = undercutHours(product.buyOrders());
+		double undercutAsk = undercutHours(product.sellOrders());
+		double fillBeforeUndercut = Math.min(
+				Math.max(0.0, perHourBid * undercutBid - queueBid),
+				Math.max(0.0, perHourAsk * undercutAsk - queueAsk));
+
+		double sizingCap = Math.min(Math.min(affordable, holdable),
+				Math.min(Math.min(targetUnits, coinCap), fillBeforeUndercut));
+		long units = (long) Math.floor(sizingCap);
 
 		if (units < 1L) {
 			return null;
 		}
 
-		units = Math.min(units, product.id().startsWith("ESSENCE_") ? MAX_ESSENCE_UNITS : MAX_ORDER_UNITS);
+		String constraint = fillBeforeUndercut <= sizingCap + 1.0E-9 ? "undercut"
+				: targetUnits <= sizingCap + 1.0E-9 ? "flow"
+				: holdable <= sizingCap + 1.0E-9 ? "inventory"
+						: affordable <= sizingCap + 1.0E-9 ? "purse" : "notional";
+		long unitCap = product.id().startsWith("ESSENCE_") ? MAX_ESSENCE_UNITS : MAX_ORDER_UNITS;
+
+		if (units > unitCap) {
+			units = unitCap;
+			constraint = "unit cap";
+		}
 
 		// Fill time: queue ahead plus our units at the market's rate, plus the fixed click cost.
-		double queueBid = queued(product.bids(), buyPrice, true);
-		double queueAsk = queued(product.asks(), sellPrice, false);
 		double hoursBid = (queueBid + units) / perHourBid;
 		double hoursAsk = (queueAsk + units) / perHourAsk;
 		double hours = Math.max(MIN_CYCLE_HOURS, hoursBid + hoursAsk + CYCLE_OVERHEAD_HOURS);
@@ -175,14 +193,10 @@ public final class FlipEngine {
 			return null;
 		}
 
-		// Being undercut costs daily limit, not coins. Each side has its own crowd.
-		double undercutBid = clamp(1.0 / (1.0 + Math.max(1, product.buyOrders()) / 8.0), 0.1, 2.0);
-		double undercutAsk = clamp(1.0 / (1.0 + Math.max(1, product.sellOrders()) / 8.0), 0.1, 2.0);
-		int relistBuy = (int) Math.min(MAX_RELISTS, Math.floor(hoursBid / undercutBid));
-		int relistSell = (int) Math.min(MAX_RELISTS, Math.floor(hoursAsk / undercutAsk));
-
+		// The order is sized to fill before the first undercut, so it is placed once and the daily
+		// limit is charged on that single order rather than on a chain of relists.
 		double profitPerCycle = units * margin;
-		double limitPerCycle = units * (buyPrice * (1 + relistBuy) + sellPrice * (1 + relistSell));
+		double limitPerCycle = units * (buyPrice + sellPrice);
 		double efficiency = limitPerCycle > 0.0 ? profitPerCycle / limitPerCycle : 0.0;
 
 		if (efficiency < MIN_LIMIT_EFFICIENCY) {
@@ -190,9 +204,24 @@ public final class FlipEngine {
 		}
 
 		long dailyVolume = Math.round(flowPerDay);
+		double flowPerHour = Math.min(perHourBid, perHourAsk);
+		double rawProfitPerHour = profitPerCycle / hours;
+		double flowProfitCap = flowPerHour * margin;
+		boolean flowCapped = rawProfitPerHour > flowProfitCap + 1.0E-6;
+		double profitPerHour = flowCapped ? flowProfitCap : rawProfitPerHour;
+
+		if (flowCapped) {
+			constraint = "flow";
+		}
 
 		return new Flip(product.id(), buyPrice, sellPrice, margin, margin / buyPrice, (int) units,
-				profitPerCycle, profitPerCycle / hours, hours, efficiency, dailyVolume);
+				profitPerCycle, profitPerHour, rawProfitPerHour, hours, efficiency, dailyVolume,
+				flowPerHour, flowCapped, constraint);
+	}
+
+	/** Hours until an order on this side is undercut, estimated from how many orders it competes with. */
+	private static double undercutHours(int orders) {
+		return clamp(1.0 / (1.0 + Math.max(1, orders) / 8.0), 0.1, 2.0);
 	}
 
 	/** Units sitting at or better than {@code price} on the side we would join. */

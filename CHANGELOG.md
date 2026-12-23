@@ -3,14 +3,174 @@
 All notable changes to BzAssist. The format follows [Keep a Changelog](https://keepachangelog.com/),
 and the project uses [semantic versioning](https://semver.org/).
 
+## [2.0.5] - 2026-12-09
+
+### Fixed
+
+- **Buy fills and item claims are parsed from the real chat lines again.** Live logs show every buy
+  fill ending with a clickable `[Go To Orders]` suffix and every item claim printing its cost per
+  unit (`bought for 16,273 each!`). The old patterns required the fill to end at `filled!` and the
+  claim to print one total, so neither line was read. No purchase cost was ever recorded, every sell
+  offer stayed unpriced, and every claim added zero to the total. The parser now removes the
+  clickable suffix and a repeated-message counter, and multiplies a per-unit claim cost by its unit
+  count. A cancelled buy order now also closes its open order from the coin refund line, which names
+  no item. Version 5 keeps a version 4 file's total, claimed basis, filled buy lots and gain
+  history. It drops untrusted unfilled orders and pending offers, but returns a priced offer's cost
+  to stock so a later claim or relist is still priced. A negative version 4 total is a real loss and
+  is no longer reset to zero.
+
+## [Unreleased]
+
+### Added
+
+- **Claim profit popups.** A bazaar sale claim that realizes a gain fades a small `+2.3m` in just
+  above the cursor, settles it into place, rises it a short way and fades it out over one
+  second. The number stays small and the colour shifts from white to green with the gain; losses
+  are red. There is no ring, shake or overshoot. Claims from one `Claim All Coins` click are summed
+  into a single popup.
+- **Claims missed while the mod was off are replayed from `logs/latest.log`.** On each world join
+  the tracker reads the current log in the background and applies only claim lines that match a
+  pending sell offer. Lines already applied, and claims already seen live, are stored in
+  `config/bzassist/replay.tsv` so a restart or a second world join cannot count the same sale twice.
+  A claim uses its log line's time, so an old sale does not count as today's profit; an offer listed
+  after the claim is ignored. An offer with no known cost stays pending until a real purchase price
+  can price it. A chat notice reports the recovered amount. Rotated older logs are not read.
+- **NPC shop flips.** `/bzassist shop` and the panel's **Shop** tab buy fixed-price stock from NPC
+  merchants and sell it on the bazaar when the shop price is below the bazaar price. The bundled
+  catalog holds 49 items across 54 offers from the wiki's NPC Buy Cost table; duplicate merchant
+  offers are kept separate and consumed cheapest first. IS walks the bid book; SO lists one tick
+  under the best ask. Purchases are untaxed and bazaar sales use the configured tax. Profit/h is
+  capped by each merchant's daily stock, the exit's flow, profitable depth, one inventory load, the
+  purse and a manual ceiling, with `[stock]`, `[sell]`, `[demand]`, `[depth]`, `[coin]`, `[inv]` and
+  `[click]` tags.
+
+### Fixed
+
+- **Total and pending now use real buy costs only.** The old ledger priced stock it had not seen
+  with the live best bid plus one tick. That estimate could be higher than the after-tax sale
+  proceeds, so a normal buy-order flip could show a negative total even while its pending offer
+  looked positive. The calculation has been rewritten: a filled buy order, a claimed `bought for`
+  figure, or an instant buy provides the cost. The live market is never a cost. A unit with no
+  recorded cost adds nothing instead of becoming a fake loss. Version 4 resets old pending offers
+  and keeps only a positive total, so a negative total left by the old model starts at zero.
+- **Profit tracking no longer invents cost basis from unfilled orders.** A `Buy Order Setup` line
+  recorded a purchase immediately, so selling older stock (or a later sale after cancelling the
+  order) was matched against money that was never spent; pending and the realized total could report
+  most of a sale as pure profit. Cost basis now comes only from items actually acquired: a claimed
+  buy order's `bought for` figure, or a filled buy order flipped into a sell offer. Cancelled buys
+  remove their open order and move no basis. Claiming items from a new purchase also no longer merges
+  it into unrelated leftover basis.
+- **A claim is matched to the offer it describes.** The claim's units and after-tax coins identify
+  the sell offer (an exact quantity wins first), so claiming two offers of the same product out of
+  order takes each one's own cost instead of the older offer's and no longer leaves the other's
+  pending profit overstated. A combined claim is accepted when its oldest-first prefix accounts for
+  both the units and the proceeds, and each consumed offer contributes its own cost and net. A claim
+  that does not fit an offer exactly consumes the closest one, so rounding or a missed setup line
+  cannot drop the sale; its gain is capped at the consumed offer's own net. A claim with no recorded
+  offer is priced from filled stock and claimed basis, so old and untracked sales count too. Units
+  with no known cost add no pending profit and are not counted as pure profit.
+- **Every sell offer, instant buy and sale counts.** A sell offer reserves a filled buy order first,
+  then claimed basis. An instant buy is a real purchase at its printed total, so it creates exact
+  basis. An open unfilled order is never a purchase. Units without a recorded cost stay unpriced:
+  they add no pending profit and are priced only at claim time, never counted as free profit. An
+  instant sell is priced from recorded stock, so it counts like a claim. A one-decimal offer is
+  matched to a whole-coin claim within 1.5 coins. Every
+  offer keeps its whole after-tax sale value; pending counts only the priced share, so an unpriced
+  offer does not look like pure profit, and a later claim prices those units or skips the gain. A partial
+  claim can use a fractional unit. Listed offers are pruned once a minute as well as on chat
+  events, so an offer past its seven-day life cannot leave pending profit on screen. A fill notice
+  picks an order with the exact quantity first, then the highest bid, then the oldest, which keeps a
+  multi-order flip's cost closer to the truth. Only the confirmed full-fill line is parsed; an
+  unconfirmed partial-fill wording is ignored rather than risk marking a whole order as bought.
+- **The profit ledger is versioned without losing the counter.** An existing older-format
+  `profit.tsv` is copied to a versioned backup (for example, `profit.v1.tsv`); its cost basis and
+  pending offers are reset because the old setup-based basis cannot be corrected, but its running
+  total is kept. The first world load prints a one-time chat notice. Version 4 keeps only a
+  positive total, so an old negative total starts at zero.
+
+### Changed
+
+- **The panel was rebuilt.** Rows are two lines at 27 px (product and profit above order size and
+  margin), the five tabs sit in an inset segmented control, the footer is a raised card, hover cards
+  have a shadow and a proper title, and the panel keeps a soft drop shadow. It is 304 px wide (down
+  to 216 on narrow windows) and fits between two and twelve rows, including every window height from
+  a 240 px GUI up, instead of always drawing fifteen and running off short screens. The bazaar column
+  now says `PROFIT / CYCLE`, the whole tab strip is clickable, and a hover card waits 350 ms so
+  sweeping the list does not flash one on every row.
+- **Bazaar product names use the in-game names.** A bundled `item-names.json`, generated from
+  Hypixel's item resource and the current NotEnoughUpdates data, names 2,190 of the 2,207 bazaar
+  products. Renamed products now read as players see them (legacy `Strong Mana` books are **Strong
+  Vitality**), unresolved levels inherit their family's current name (so every Counter-Strike level
+  matches), attribute shards use their current in-game names (renamed mobs such as **Inkling**, and
+  one-word spellings such as **Seashine** and **Flipflopper**), multi-word ids are capitalised
+  correctly, and the legacy on-screen name learning that could turn a GUI category such as
+  "Gemstone" into a product name is gone.
+- The panel now has five tabs: Bazaar, Forge, NPC, Craft and Shop. `/bzassist shop` joins the chat
+  commands; `/bzassist npc` still covers the opposite bazaar-to-NPC direction.
+
 ## [2.0.3] - 2026-11-24
 
 ### Added
 
+- **Auction-priced forge recipes.** The forge catalog now includes the Mithril, Gemstone and
+  Titanium drill lines, Divan's Drill, all four Mithril and Titanium equipment pieces, all four
+  Gemstone equipment pieces, Dwarven Handwarmers, and the Pendant of Divan. Auction-only outputs
+  are valued at their lowest BIN after the tiered AH listing fee and claim tax; auction-only
+  materials are bought at their lowest BIN. Bazaar recipes keep the existing depth, flow and IB/BO
+  model, and the shared lowest-BIN feed queues requests from both the forge and Bits Shop.
+- **Settings commands.** `/bzassist tax <percent>` sets the Bazaar sell tax and reranks the list,
+  and `/bzassist forge quickforge <0-30>` sets the Quick Forge time reduction. Both save to the
+  existing properties file, so neither requires a manual config edit.
 - **The panel is draggable.** Hold the left mouse button anywhere on the panel and move it to
   place it wherever you want. The position is saved in `config/bzassist.properties` as `panel_x`
   and `panel_y`, restored the next time the Bazaar opens, and clamped to stay fully on screen after
   a resolution change. Clicks over the panel no longer reach the container behind it.
+- **NPC flips.** `/bzassist npc` and the panel's NPC tab price products bought on the bazaar and
+  sold to a merchant. Instant buying walks the ask book only while the next unit is below the NPC
+  price; buy orders use one tick above the best bid. Both methods are capped by bazaar flow, visible
+  depth, a 60,000-items-per-hour manual ceiling and the configurable daily NPC limit, and each row
+  shows the time to exhaust that cap. NPC prices ship with the mod, and NPC sales are untaxed.
+- **Craft flips.** `/bzassist craft` and the panel's Craft tab price 322 bundled recipes whose output
+  and every material are on the bazaar. Each recipe is quoted for instant-buy or buy-order materials
+  and instant-sell or sell-offer output, with profit per item, expected batch, items and crafts per
+  hour, and the binding market, click, purse or inventory limit. The catalog is generated from the
+  community NEU repository.
+- **Forge tab and shopping list.** The panel now has Bazaar, Forge, NPC and Craft tabs. The Forge
+  tab lists the top 15 forge flips; hovering a row shows its materials, clicking a bazaar material
+  opens `/bz <material>`, right-clicking copies that command, clicking an Auction House material
+  copies its name, and the footer button copies an aggregated quantity shopping list. Craft rows
+  use the same material hover card and copy the same aggregated list.
+
+### Changed
+
+- **Compact, animated profit labels.** Panel and chat profit figures use compact units such as
+  `15.33M` and `2B`. A gain counts up with a short ease-out and a brighter colour; a reset snaps
+  straight to zero.
+- **Full profit reset.** `/bzassist profit reset` now clears the realized total, pending offers,
+  cost basis and history. `/bzassist pending reset` still clears pending offers only.
+- **Liquidity-aware profit estimates.** Forge profit/h now uses the HOTM slot count (2 slots at HOTM 2,
+  up to 7 at HOTM 7+), caps bazaar outputs and materials by their weekly flow, and caps auction-only
+  outputs and materials by their observed sales per day, with `[slots]`, `[demand]`, `[mats]` and
+  `[purse]` tags. A recipe the detected purse cannot pay for is left out. Bazaar profit/h is capped
+  at the slower book flow and each row shows its sizing limit.
+- **Forge flips rank by the best profit/hour.** Each forge row takes the higher of its insta-buy and
+  buy-order rates and labels the winning method after `/h`, so the list is ordered by the displayed
+  realistic figure.
+
+### Fixed
+
+- **Order sizes stop at what can fill before the next undercut.** Sizing now caps the quantity at the
+  flow that can trade before someone improves the price. A larger order sits behind the new top and
+  only fills after relists, which spend daily limit without guaranteeing a fill. On a live snapshot
+  this reduced fast-undercut rows from 238 → 63 TitanoBoa, 183 → 47 Seared Escargot, 2,240 → 851
+  Enchanted Rabbit and 39,236 → 12,078 Essence Gold, while profit/h stayed within about 10% of the
+  target-fill estimate because the smaller order fills faster. Thin books keep the target-fill size;
+  a `cut` tag marks a row the undercut cap limited.
+- **Forge flips stop assuming an infinite Auction House.** Auction-only outputs were repeated at slot
+  pace, so a 30-second drill recipe could claim over 100B/h. Outputs and auction materials are now
+  capped by SkyCofl's seven-day sales-per-day figure; while that lookup is still loading the cap is
+  one sale per day and the tooltip marks it assumed. Recipes costing more than the detected purse are
+  hidden, and the crafts the purse can fund cap the pace.
 
 ## [2.0.2] - 2026-11-24
 

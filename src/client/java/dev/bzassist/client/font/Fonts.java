@@ -13,8 +13,14 @@ public final class Fonts {
 	public static final Identifier INTER_SEMIBOLD =
 			Identifier.fromNamespaceAndPath(BzAssist.MOD_ID, "fonts/inter_semibold.ttf");
 
+	/** Official Lucide icon font (lucide-static 1.79.0, ISC). */
+	public static final Identifier LUCIDE =
+			Identifier.fromNamespaceAndPath(BzAssist.MOD_ID, "fonts/lucide.ttf");
+
 	private static TtfFont interSemibold;
 	private static boolean attempted;
+	private static TtfFont lucide;
+	private static boolean attemptedLucide;
 
 	private Fonts() {
 	}
@@ -27,6 +33,16 @@ public final class Fonts {
 		}
 
 		return interSemibold;
+	}
+
+	/** The Lucide icon font, or {@code null} if it could not be loaded (logged once). */
+	public static TtfFont lucide() {
+		if (lucide == null && !attemptedLucide) {
+			attemptedLucide = true;
+			lucide = load(LUCIDE);
+		}
+
+		return lucide;
 	}
 
 	private static TtfFont load(Identifier id) {

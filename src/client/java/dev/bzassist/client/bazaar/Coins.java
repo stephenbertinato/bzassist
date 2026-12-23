@@ -54,22 +54,44 @@ public final class Coins {
 		return String.format(Locale.ROOT, "%,.1f", value);
 	}
 
-	/** {@code 12345678.0} to {@code "12.35m"}, for columns that must stay short. */
+	/** {@code 15330000.0} to {@code "15.33M"}, for columns that must stay short. */
 	public static String compact(double value) {
 		double abs = Math.abs(value);
 
-		if (abs >= 1.0E9) {
-			return String.format(Locale.ROOT, "%.2fb", value / 1.0E9);
+		if (!Double.isFinite(value) || abs < 0.5) {
+			return "0";
 		}
 
-		if (abs >= 1.0E6) {
-			return String.format(Locale.ROOT, "%.2fm", value / 1.0E6);
+		if (abs >= 999_500_000_000.0) {
+			return unit(value / 1.0E12, "T");
 		}
 
-		if (abs >= 1.0E3) {
-			return String.format(Locale.ROOT, "%.1fk", value / 1.0E3);
+		if (abs >= 999_500_000.0) {
+			return unit(value / 1.0E9, "B");
+		}
+
+		if (abs >= 999_500.0) {
+			return unit(value / 1.0E6, "M");
+		}
+
+		if (abs >= 999.5) {
+			return unit(value / 1.0E3, "K");
 		}
 
 		return String.format(Locale.ROOT, "%.0f", value);
+	}
+
+	private static String unit(double value, String suffix) {
+		String text = String.format(Locale.ROOT, "%.2f", value);
+
+		while (text.endsWith("0")) {
+			text = text.substring(0, text.length() - 1);
+		}
+
+		if (text.endsWith(".")) {
+			text = text.substring(0, text.length() - 1);
+		}
+
+		return text + suffix;
 	}
 }

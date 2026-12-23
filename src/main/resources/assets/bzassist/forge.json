@@ -1,0 +1,1218 @@
+{
+  "recipes": [
+    {
+      "id": "AMBER_MATERIAL",
+      "name": "Amber Material",
+      "hours": 6,
+      "hotm": 6,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "FINE_AMBER_GEM",
+          "name": "Fine Amber Gemstone",
+          "qty": 12
+        },
+        {
+          "id": "GOLDEN_PLATE",
+          "name": "Golden Plate",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "BEJEWELED_HANDLE",
+      "name": "Bejeweled Handle",
+      "hours": 0.0083,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "GLACITE_JEWEL",
+          "name": "Glacite Jewel",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "DIAMONITE",
+      "name": "Diamonite",
+      "hours": 6,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "REFINED_DIAMOND",
+          "name": "Refined Diamond",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "DIVAN_POWDER_COATING",
+      "name": "Divan's Powder Coating",
+      "hours": 36,
+      "hotm": 4,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "DIVAN_FRAGMENT",
+          "name": "Divan Fragment",
+          "qty": 5
+        },
+        {
+          "id": "ENCHANTED_GOLD_BLOCK",
+          "name": "Enchanted Gold Block",
+          "qty": 16
+        },
+        {
+          "id": "GLOSSY_GEMSTONE",
+          "name": "Glossy Gemstone",
+          "qty": 32
+        },
+        {
+          "id": "REFINED_MINERAL",
+          "name": "Refined Mineral",
+          "qty": 32
+        }
+      ]
+    },
+    {
+      "id": "DRILL_ENGINE",
+      "name": "Drill Motor",
+      "hours": 30,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_IRON_BLOCK",
+          "name": "Enchanted Iron Block",
+          "qty": 1
+        },
+        {
+          "id": "ENCHANTED_REDSTONE_BLOCK",
+          "name": "Enchanted Redstone Block",
+          "qty": 3
+        },
+        {
+          "id": "GOLDEN_PLATE",
+          "name": "Golden Plate",
+          "qty": 1
+        },
+        {
+          "id": "TREASURITE",
+          "name": "Treasurite",
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "id": "ROCK_GEMSTONE",
+      "name": "Dwarven Geode",
+      "hours": 6,
+      "hotm": 3,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_COBBLESTONE",
+          "name": "Enchanted Cobblestone",
+          "qty": 128
+        },
+        {
+          "id": "TREASURITE",
+          "name": "Treasurite",
+          "qty": 64
+        }
+      ]
+    },
+    {
+      "id": "FRIGID_HUSK",
+      "name": "Frigid Husk",
+      "hours": 6,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "FLAWLESS_ONYX_GEM",
+          "name": "Flawless Onyx Gemstone",
+          "qty": 1
+        },
+        {
+          "id": "GLACITE_AMALGAMATION",
+          "name": "Glacite Amalgamation",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "id": "FUEL_TANK",
+      "name": "Fuel Canister",
+      "hours": 10,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_COAL_BLOCK",
+          "name": "Enchanted Coal Block",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "GEMSTONE_MIXTURE",
+      "name": "Gemstone Mixture",
+      "hours": 4,
+      "hotm": 4,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "FINE_AMBER_GEM",
+          "name": "Fine Amber Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "FINE_AMETHYST_GEM",
+          "name": "Fine Amethyst Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "FINE_JADE_GEM",
+          "name": "Fine Jade Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "FINE_SAPPHIRE_GEM",
+          "name": "Fine Sapphire Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "SLUDGE_JUICE",
+          "name": "Sludge Juice",
+          "qty": 320
+        }
+      ]
+    },
+    {
+      "id": "GLACITE_AMALGAMATION",
+      "name": "Glacite Amalgamation",
+      "hours": 4,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_GLACITE",
+          "name": "Enchanted Glacite",
+          "qty": 256
+        },
+        {
+          "id": "FINE_AQUAMARINE_GEM",
+          "name": "Fine Aquamarine Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "FINE_CITRINE_GEM",
+          "name": "Fine Citrine Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "FINE_ONYX_GEM",
+          "name": "Fine Onyx Gemstone",
+          "qty": 4
+        },
+        {
+          "id": "FINE_PERIDOT_GEM",
+          "name": "Fine Peridot Gemstone",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "id": "GLEAMING_CRYSTAL",
+      "name": "Gleaming Crystal",
+      "hours": 6,
+      "hotm": 4,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "GLOSSY_GEMSTONE",
+          "name": "Glossy Gemstone",
+          "qty": 32
+        },
+        {
+          "id": "REFINED_DIAMOND",
+          "name": "Refined Diamond",
+          "qty": 2
+        },
+        {
+          "id": "REFINED_MITHRIL",
+          "name": "Refined Mithril",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "GOLDEN_PLATE",
+      "name": "Golden Plate",
+      "hours": 6,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_GOLD_BLOCK",
+          "name": "Enchanted Gold Block",
+          "qty": 2
+        },
+        {
+          "id": "GLACITE_JEWEL",
+          "name": "Glacite Jewel",
+          "qty": 5
+        },
+        {
+          "id": "REFINED_DIAMOND",
+          "name": "Refined Diamond",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_PLATE",
+      "name": "Mithril Plate",
+      "hours": 18,
+      "hotm": 3,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_IRON_BLOCK",
+          "name": "Enchanted Iron Block",
+          "qty": 1
+        },
+        {
+          "id": "GOLDEN_PLATE",
+          "name": "Golden Plate",
+          "qty": 1
+        },
+        {
+          "id": "REFINED_MITHRIL",
+          "name": "Refined Mithril",
+          "qty": 5
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "PERFECT_PLATE",
+      "name": "Perfect Plate",
+      "hours": 0.5,
+      "hotm": 10,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "MITHRIL_PLATE",
+          "name": "Mithril Plate",
+          "qty": 1
+        },
+        {
+          "id": "TUNGSTEN_PLATE",
+          "name": "Tungsten Plate",
+          "qty": 1
+        },
+        {
+          "id": "UMBER_PLATE",
+          "name": "Umber Plate",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "PETRIFIED_STARFALL",
+      "name": "Petrified Starfall",
+      "hours": 6,
+      "hotm": 3,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "STARFALL",
+          "name": "Starfall",
+          "qty": 512
+        }
+      ]
+    },
+    {
+      "id": "POCKET_ICEBERG",
+      "name": "Pocket Iceberg",
+      "hours": 6,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "GLACITE_JEWEL",
+          "name": "Glacite Jewel",
+          "qty": 5
+        }
+      ]
+    },
+    {
+      "id": "POWER_CRYSTAL",
+      "name": "Power Crystal",
+      "hours": 2,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "STARFALL",
+          "name": "Starfall",
+          "qty": 256
+        }
+      ]
+    },
+    {
+      "id": "PURE_MITHRIL",
+      "name": "Pure Mithril",
+      "hours": 6,
+      "hotm": 3,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "REFINED_MITHRIL",
+          "name": "Refined Mithril",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "REFINED_DIAMOND",
+      "name": "Refined Diamond",
+      "hours": 8,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_DIAMOND_BLOCK",
+          "name": "Enchanted Diamond Block",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "REFINED_MITHRIL",
+      "name": "Refined Mithril",
+      "hours": 6,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_MITHRIL",
+          "name": "Enchanted Mithril",
+          "qty": 160
+        }
+      ]
+    },
+    {
+      "id": "REFINED_TITANIUM",
+      "name": "Refined Titanium",
+      "hours": 12,
+      "hotm": 2,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_TITANIUM",
+          "name": "Enchanted Titanium",
+          "qty": 16
+        }
+      ]
+    },
+    {
+      "id": "REFINED_TUNGSTEN",
+      "name": "Refined Tungsten",
+      "hours": 1,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_TUNGSTEN",
+          "name": "Enchanted Tungsten",
+          "qty": 160
+        }
+      ]
+    },
+    {
+      "id": "REFINED_UMBER",
+      "name": "Refined Umber",
+      "hours": 1,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_UMBER",
+          "name": "Enchanted Umber",
+          "qty": 160
+        }
+      ]
+    },
+    {
+      "id": "HOT_STUFF",
+      "name": "Scorched Topaz",
+      "hours": 6,
+      "hotm": 4,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_HARD_STONE",
+          "name": "Enchanted Hard Stone",
+          "qty": 128
+        },
+        {
+          "id": "FLAWLESS_TOPAZ_GEM",
+          "name": "Flawless Topaz Gemstone",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SKELETON_KEY",
+      "name": "Skeleton Key",
+      "hours": 0.5,
+      "hotm": 10,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "BEJEWELED_HANDLE",
+          "name": "Bejeweled Handle",
+          "qty": 1
+        },
+        {
+          "id": "PERFECT_PLATE",
+          "name": "Perfect Plate",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_TESSERACT",
+      "name": "Titanium Tesseract",
+      "hours": 6,
+      "hotm": 3,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "ENCHANTED_LAPIS_LAZULI",
+          "name": "Enchanted Lapis Lazuli",
+          "qty": 16
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TUNGSTEN_KEY",
+      "name": "Tungsten Key",
+      "hours": 0.0083,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "BEJEWELED_HANDLE",
+          "name": "Bejeweled Handle",
+          "qty": 1
+        },
+        {
+          "id": "ENCHANTED_TUNGSTEN",
+          "name": "Enchanted Tungsten",
+          "qty": 192
+        }
+      ]
+    },
+    {
+      "id": "TUNGSTEN_PLATE",
+      "name": "Tungsten Plate",
+      "hours": 3,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "GLACITE_AMALGAMATION",
+          "name": "Glacite Amalgamation",
+          "qty": 1
+        },
+        {
+          "id": "REFINED_TUNGSTEN",
+          "name": "Refined Tungsten",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "id": "UMBER_KEY",
+      "name": "Umber Key",
+      "hours": 0.0083,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "BEJEWELED_HANDLE",
+          "name": "Bejeweled Handle",
+          "qty": 1
+        },
+        {
+          "id": "ENCHANTED_UMBER",
+          "name": "Enchanted Umber",
+          "qty": 192
+        }
+      ]
+    },
+    {
+      "id": "UMBER_PLATE",
+      "name": "Umber Plate",
+      "hours": 3,
+      "hotm": 7,
+      "coins": 0,
+      "inputs": [
+        {
+          "id": "GLACITE_AMALGAMATION",
+          "name": "Glacite Amalgamation",
+          "qty": 1
+        },
+        {
+          "id": "REFINED_UMBER",
+          "name": "Refined Umber",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_DRILL_1",
+      "name": "Mithril Drill SX-R226",
+      "hours": 4,
+      "hotm": 2,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "DRILL_ENGINE",
+          "name": "Drill Motor",
+          "qty": 1
+        },
+        {
+          "id": "REFINED_MITHRIL",
+          "name": "Refined Mithril",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_DRILL_2",
+      "name": "Mithril Drill SX-R326",
+      "hours": 0.0083,
+      "hotm": 3,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "MITHRIL_DRILL_1",
+          "name": "Mithril Drill SX-R226",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "GOLDEN_PLATE",
+          "name": "Golden Plate",
+          "qty": 5
+        },
+        {
+          "id": "MITHRIL_PLATE",
+          "name": "Mithril Plate",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "GEMSTONE_DRILL_1",
+      "name": "Ruby Drill TX-15",
+      "hours": 4,
+      "hotm": 4,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "DRILL_ENGINE",
+          "name": "Drill Motor",
+          "qty": 1
+        },
+        {
+          "id": "FUEL_TANK",
+          "name": "Fuel Canister",
+          "qty": 1
+        },
+        {
+          "id": "FINE_RUBY_GEM",
+          "name": "Fine Ruby Gemstone",
+          "qty": 6
+        }
+      ]
+    },
+    {
+      "id": "GEMSTONE_DRILL_2",
+      "name": "Gemstone Drill LT-522",
+      "hours": 0.0083,
+      "hotm": 4,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GEMSTONE_DRILL_1",
+          "name": "Ruby Drill TX-15",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "GEMSTONE_MIXTURE",
+          "name": "Gemstone Mixture",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "GEMSTONE_DRILL_3",
+      "name": "Topaz Drill KGR-12",
+      "hours": 0.0083,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GEMSTONE_DRILL_2",
+          "name": "Gemstone Drill LT-522",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "FLAWLESS_TOPAZ_GEM",
+          "name": "Flawless Topaz Gemstone",
+          "qty": 1
+        },
+        {
+          "id": "GEMSTONE_MIXTURE",
+          "name": "Gemstone Mixture",
+          "qty": 3
+        },
+        {
+          "id": "MAGMA_CORE",
+          "name": "Magma Core",
+          "qty": 5
+        }
+      ]
+    },
+    {
+      "id": "GEMSTONE_DRILL_4",
+      "name": "Jasper Drill X",
+      "hours": 0.0083,
+      "hotm": 6,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GEMSTONE_DRILL_3",
+          "name": "Topaz Drill KGR-12",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "FLAWLESS_JASPER_GEM",
+          "name": "Flawless Jasper Gemstone",
+          "qty": 1
+        },
+        {
+          "id": "TREASURITE",
+          "name": "Treasurite",
+          "qty": 100
+        },
+        {
+          "id": "MAGMA_CORE",
+          "name": "Magma Core",
+          "qty": 16
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_DRILL_1",
+      "name": "Titanium Drill DR-X355",
+      "hours": 4,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "DRILL_ENGINE",
+          "name": "Drill Motor",
+          "qty": 1
+        },
+        {
+          "id": "FUEL_TANK",
+          "name": "Fuel Canister",
+          "qty": 1
+        },
+        {
+          "id": "GOLDEN_PLATE",
+          "name": "Golden Plate",
+          "qty": 6
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 10
+        },
+        {
+          "id": "REFINED_MITHRIL",
+          "name": "Refined Mithril",
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_DRILL_2",
+      "name": "Titanium Drill DR-X455",
+      "hours": 0.0083,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "TITANIUM_DRILL_1",
+          "name": "Titanium Drill DR-X355",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "REFINED_DIAMOND",
+          "name": "Refined Diamond",
+          "qty": 10
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 12
+        },
+        {
+          "id": "MITHRIL_PLATE",
+          "name": "Mithril Plate",
+          "qty": 5
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_DRILL_3",
+      "name": "Titanium Drill DR-X555",
+      "hours": 0.0083,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "TITANIUM_DRILL_2",
+          "name": "Titanium Drill DR-X455",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "REFINED_DIAMOND",
+          "name": "Refined Diamond",
+          "qty": 20
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 32
+        },
+        {
+          "id": "ENCHANTED_IRON_BLOCK",
+          "name": "Enchanted Iron Block",
+          "qty": 2
+        },
+        {
+          "id": "MITHRIL_PLATE",
+          "name": "Mithril Plate",
+          "qty": 15
+        },
+        {
+          "id": "PLASMA",
+          "name": "Plasma",
+          "qty": 20
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_DRILL_4",
+      "name": "Titanium Drill DR-X655",
+      "hours": 0.0083,
+      "hotm": 6,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "TITANIUM_DRILL_3",
+          "name": "Titanium Drill DR-X555",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "CORLEONITE",
+          "name": "Corleonite",
+          "qty": 30
+        },
+        {
+          "id": "FLAWLESS_RUBY_GEM",
+          "name": "Flawless Ruby Gemstone",
+          "qty": 1
+        },
+        {
+          "id": "REFINED_DIAMOND",
+          "name": "Refined Diamond",
+          "qty": 5
+        },
+        {
+          "id": "GEMSTONE_MIXTURE",
+          "name": "Gemstone Mixture",
+          "qty": 16
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 12
+        },
+        {
+          "id": "MITHRIL_PLATE",
+          "name": "Mithril Plate",
+          "qty": 5
+        }
+      ]
+    },
+    {
+      "id": "DIVAN_DRILL",
+      "name": "Divan's Drill",
+      "hours": 0.0083,
+      "hotm": 7,
+      "coins": 50000000,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "TITANIUM_DRILL_4",
+          "name": "Titanium Drill DR-X655",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "DIVAN_ALLOY",
+          "name": "Divan's Alloy",
+          "qty": 1,
+          "auction": true
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_GAUNTLET",
+      "name": "Mithril Gauntlet",
+      "hours": 1,
+      "hotm": 2,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "ENCHANTED_MITHRIL",
+          "name": "Enchanted Mithril",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_BELT",
+      "name": "Mithril Belt",
+      "hours": 1,
+      "hotm": 2,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "ENCHANTED_MITHRIL",
+          "name": "Enchanted Mithril",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_CLOAK",
+      "name": "Mithril Cloak",
+      "hours": 1,
+      "hotm": 2,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "ENCHANTED_MITHRIL",
+          "name": "Enchanted Mithril",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "MITHRIL_NECKLACE",
+      "name": "Mithril Necklace",
+      "hours": 1,
+      "hotm": 2,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "ENCHANTED_MITHRIL",
+          "name": "Enchanted Mithril",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_GAUNTLET",
+      "name": "Titanium Gauntlet",
+      "hours": 4.5,
+      "hotm": 3,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "MITHRIL_GAUNTLET",
+          "name": "Mithril Gauntlet",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "REFINED_MINERAL",
+          "name": "Refined Mineral",
+          "qty": 16
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_BELT",
+      "name": "Titanium Belt",
+      "hours": 4.5,
+      "hotm": 3,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "MITHRIL_BELT",
+          "name": "Mithril Belt",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "REFINED_MINERAL",
+          "name": "Refined Mineral",
+          "qty": 16
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_CLOAK",
+      "name": "Titanium Cloak",
+      "hours": 4.5,
+      "hotm": 3,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "MITHRIL_CLOAK",
+          "name": "Mithril Cloak",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "REFINED_MINERAL",
+          "name": "Refined Mineral",
+          "qty": 16
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TITANIUM_NECKLACE",
+      "name": "Titanium Necklace",
+      "hours": 4.5,
+      "hotm": 3,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "MITHRIL_NECKLACE",
+          "name": "Mithril Necklace",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "REFINED_MINERAL",
+          "name": "Refined Mineral",
+          "qty": 16
+        },
+        {
+          "id": "REFINED_TITANIUM",
+          "name": "Refined Titanium",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "DIVAN_PENDANT",
+      "name": "Pendant of Divan",
+      "hours": 168,
+      "hotm": 10,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "SHATTERED_PENDANT",
+          "name": "Shattered Locket",
+          "qty": 1,
+          "auction": true
+        },
+        {
+          "id": "PERFECT_PLATE",
+          "name": "Perfect Plate",
+          "qty": 1
+        },
+        {
+          "id": "DIVAN_FRAGMENT",
+          "name": "Divan Fragment",
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "id": "AMBER_NECKLACE",
+      "name": "Amber Necklace",
+      "hours": 24,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GLOSSY_GEMSTONE",
+          "name": "Glossy Gemstone",
+          "qty": 32
+        },
+        {
+          "id": "FLAWLESS_AMBER_GEM",
+          "name": "Flawless Amber Gemstone",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SAPPHIRE_CLOAK",
+      "name": "Sapphire Cloak",
+      "hours": 24,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GLOSSY_GEMSTONE",
+          "name": "Glossy Gemstone",
+          "qty": 32
+        },
+        {
+          "id": "FLAWLESS_SAPPHIRE_GEM",
+          "name": "Flawless Sapphire Gemstone",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "JADE_BELT",
+      "name": "Jade Belt",
+      "hours": 24,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GLOSSY_GEMSTONE",
+          "name": "Glossy Gemstone",
+          "qty": 32
+        },
+        {
+          "id": "FLAWLESS_JADE_GEM",
+          "name": "Flawless Jade Gemstone",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "AMETHYST_GAUNTLET",
+      "name": "Amethyst Gauntlet",
+      "hours": 24,
+      "hotm": 5,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "GLOSSY_GEMSTONE",
+          "name": "Glossy Gemstone",
+          "qty": 32
+        },
+        {
+          "id": "FLAWLESS_AMETHYST_GEM",
+          "name": "Flawless Amethyst Gemstone",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "DWARVEN_HANDWARMERS",
+      "name": "Dwarven Handwarmers",
+      "hours": 4,
+      "hotm": 8,
+      "coins": 0,
+      "auction": true,
+      "inputs": [
+        {
+          "id": "UMBER_PLATE",
+          "name": "Umber Plate",
+          "qty": 1
+        },
+        {
+          "id": "TUNGSTEN_PLATE",
+          "name": "Tungsten Plate",
+          "qty": 1
+        },
+        {
+          "id": "FLAWLESS_JADE_GEM",
+          "name": "Flawless Jade Gemstone",
+          "qty": 1
+        },
+        {
+          "id": "FLAWLESS_AMBER_GEM",
+          "name": "Flawless Amber Gemstone",
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}

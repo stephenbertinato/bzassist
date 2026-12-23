@@ -44,3 +44,11 @@ replay_*.log
 
 .venv/
 __pycache__/
+
+# local only: notes, tool state and stray nested copies
+
+BACKUP.md
+.cloud-attachments/
+.freebuff/
+gradle/gradle/
+tools/tools/
