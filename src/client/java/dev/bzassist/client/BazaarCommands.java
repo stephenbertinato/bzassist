@@ -25,12 +25,15 @@ import dev.bzassist.client.ui.StubFlipSource;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 
 /** {@code /bzassist} — a chat fallback for the panel plus refresh and visibility. */
 public final class BazaarCommands {
+	private static Runnable pendingOpen;
+
 	private BazaarCommands() {
 	}
 
@@ -84,6 +87,18 @@ public final class BazaarCommands {
 								.executes(context -> craft(context.getSource())))
 						.then(ClientCommands.literal("bits")
 								.executes(context -> bits(context.getSource())))));
+
+		// A screen opened by a chat command is removed in the same key press while ChatScreen
+		// closes. Open it on the next tick, once the chat screen is gone.
+		ClientTickEvents.END_CLIENT_TICK.register(client -> {
+			if (pendingOpen == null || client.gui.screen() != null) {
+				return;
+			}
+
+			Runnable open = pendingOpen;
+			pendingOpen = null;
+			open.run();
+		});
 	}
 
 	private static int help(FabricClientCommandSource source) {
@@ -188,7 +203,7 @@ public final class BazaarCommands {
 
 	private static int panel(FabricClientCommandSource source, boolean stub) {
 		FlipSource feed = stub ? new StubFlipSource() : new OptimizerFlipSource();
-		Minecraft.getInstance().setScreenAndShow(new BazaarPanelScreen(feed));
+		pendingOpen = () -> Minecraft.getInstance().setScreenAndShow(new BazaarPanelScreen(feed));
 		return 1;
 	}
 
